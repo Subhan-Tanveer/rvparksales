@@ -89,6 +89,7 @@ export default function SiteFooter() {
               <li><Link href="/brokers/">RV Park Brokers</Link></li>
               <li><Link href="/developers/">RV Park Developers</Link></li>
               <li><Link href="/reviews/">Reviews</Link></li>
+              <li><Link href="/guides/">Buying &amp; Selling Guides</Link></li>
               <li><Link href="/faq/">FAQ</Link></li>
               <li><Link href="/contact/">Contact</Link></li>
               <li><Link href="/blog-buying-and-selling-rv-parks/">Blog</Link></li>

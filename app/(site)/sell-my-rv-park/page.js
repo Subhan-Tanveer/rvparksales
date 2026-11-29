@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import GuidesStrip from '@/components/GuidesStrip';
 import PageBand from '@/components/PageBand';
 import ReviewWall from '@/components/home/ReviewWall';
 import SellerForm from '@/components/SellerForm';
@@ -163,6 +164,8 @@ export default async function SellPage() {
           <ReviewWall items={reviews} />
         </div>
       </section>
+
+      <GuidesStrip title="Seller guides" picks={['how-to-sell-an-rv-park', 'how-to-value-an-rv-park', 'sell-rv-park-by-owner-vs-broker', 'rv-park-taxes-when-selling']} />
 
       <section className="cn-sec cn-paper2">
         <div className="l-section-h" style={{ maxWidth: 1100 }}>

@@ -1,4 +1,5 @@
 import { US_STATES } from '@/lib/states';
+import { GUIDES, GUIDES_UPDATED } from '@/lib/guides';
 import { allListings, brokers, developers, vendors, posts, pages, categories, statesWithListings, stateSlug, SITE, loadContent } from '@/lib/content';
 
 // A plain route handler (not Next's special sitemap.js file) so it also builds
@@ -21,6 +22,8 @@ export async function GET() {
     ['/pricing/', 'monthly', 0.8],
     ['/brokers/', 'monthly', 0.6],
     ['/blog-buying-and-selling-rv-parks/', 'weekly', 0.7],
+    ['/guides/', 'weekly', 0.8, GUIDES_UPDATED],
+    ...GUIDES.map((g) => [`/guides/${g.slug}/`, 'monthly', 0.7, GUIDES_UPDATED]),
     ['/reviews/', 'monthly', 0.5],
     ['/contact/', 'yearly', 0.5],
     ...EXTRA.map((p) => [p, 'monthly', 0.7]),

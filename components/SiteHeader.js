@@ -36,6 +36,7 @@ const MENU = [
   {
     label: 'Resources', href: '/blog-buying-and-selling-rv-parks/',
     sub: [
+      { label: 'Buying & Selling Guides', href: '/guides/' },
       { label: 'Blog', href: '/blog-buying-and-selling-rv-parks/' },
       { label: 'Vendors and Services', href: '/services/' },
       { label: 'FAQ', href: '/faq/' },

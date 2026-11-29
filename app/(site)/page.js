@@ -10,6 +10,7 @@ import FindPark from '@/components/home/FindPark';
 import SelectCard from '@/components/home/SelectCard';
 import Split from '@/components/fx/Split';
 import Marquee from '@/components/fx/Marquee';
+import GuidesStrip from '@/components/GuidesStrip';
 import { listingsForSale, statesForSale, posts, testimonials, featuredRank, SITE, loadContent } from '@/lib/content';
 
 export const metadata = {
@@ -233,6 +234,8 @@ export default async function Home() {
       </section>
 
       {/* Final seller CTA */}
+      <GuidesStrip title="2026 buyer and seller guides" picks={['rv-park-cap-rates', 'how-much-does-an-rv-park-cost', 'how-to-sell-an-rv-park', 'camping-and-rv-industry-trends-2026']} />
+
       <section className="final-cta cn-ink">
         <div className="final-bg" style={{ backgroundImage: 'url(/images/site/rv-parks-3.jpg)' }} data-parallax="0.2" aria-hidden="true" />
         <Marquee items={['Let’s talk', 'Free consultation', 'What is my park worth?']} className="mq-giant" speed={30} sep="●" />

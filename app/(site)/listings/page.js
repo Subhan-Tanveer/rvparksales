@@ -2,6 +2,7 @@ import { Suspense } from 'react';
 import ListingsArchive from '@/components/ListingsArchive';
 import PageBand from '@/components/PageBand';
 import ParkIndex from '@/components/ParkIndex';
+import GuidesStrip from '@/components/GuidesStrip';
 import PricingSection, { PricingStrip } from '@/components/PricingSection';
 import { US_STATES } from '@/lib/states';
 import { JsonLd, breadcrumbs, itemList } from '@/lib/seo';
@@ -32,6 +33,7 @@ export default async function ListingsPage() {
       <Suspense fallback={<p style={{ padding: 40 }}>Loading listings…</p>}>
         <ListingsArchive listings={leanListings()} />
       </Suspense>
+      <GuidesStrip title="Before you buy" picks={['how-much-does-an-rv-park-cost', 'rv-park-due-diligence-checklist', 'rv-park-financing', 'is-an-rv-park-a-good-investment']} />
       <PricingSection />
       <ParkIndex title="Browse RV parks by state" listings={all} states={US_STATES} collapsed />
     </>

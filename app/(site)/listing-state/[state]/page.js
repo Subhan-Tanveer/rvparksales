@@ -1,4 +1,5 @@
 import { Suspense } from 'react';
+import GuidesStrip from '@/components/GuidesStrip';
 import { notFound } from 'next/navigation';
 import ListingsArchive from '@/components/ListingsArchive';
 import PageBand from '@/components/PageBand';
@@ -95,6 +96,7 @@ export default async function StatePage({ params }) {
       {nearby.length > 0 && (
         <ParkIndex title={bordering ? `RV parks for sale near ${name}` : 'Featured RV parks for sale nationwide'} intro={`Parks for sale right now in ${nearStates.slice(0, 8).join(', ')}.`} listings={nearby} />
       )}
+      <GuidesStrip title={`Buying or selling in ${name}? Start here`} picks={['how-much-does-an-rv-park-cost', 'rv-park-cap-rates', 'rv-park-financing', 'how-to-sell-an-rv-park']} />
       <PricingSection eyebrow={`Selling a park in ${name}?`} />
       <section className="l-section park-index state-cta">
         <div className="l-section-h">
